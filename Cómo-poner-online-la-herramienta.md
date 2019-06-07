@@ -1,4 +1,4 @@
 Algunas sugerencias para poner online la herramienta:
-Descargar [ngrok](https://ngrok.com/download)
-Descomprimirlo el archivo descargado
-Ejecutar ./ngrok http 80 desde la consola de comandos
+1. Descargar [ngrok](https://ngrok.com/download)
+2. Descomprimirlo el archivo descargado
+3. Ejecutar ./ngrok http 80 desde la consola de comandos
