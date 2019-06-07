@@ -1,6 +1,6 @@
 Welcome to the herramienta-web-resuelvo-explorando wiki!
 
-Esta herramienta ha sido usada para crear las siguientes instancias de actividadades:
+Esta herramienta ha sido usada para crear las siguientes instancias de actividades:
 
 -**Conservación de condrictios de la costa atlántica Argentina**.
 Proyecto miembro de la convocatoria 2017 a proyectos de innovación de la Facultad de Informática y caso de estudio presentado en CIACIAR 2018. (Noviembre 2018)
