@@ -1,0 +1,1 @@
+- Mozzon Corporaal, F. R., Dal Bianco, P. A., Lliteras, A. B., Grigera, J., & Gordillo, S. E. (2018). **Una herramienta de autor web para generar aplicaciones educativas basadas en posicionamiento con interacción física**. In XXIV Congreso Argentino de Ciencias de la Computación (La Plata, 2018).
