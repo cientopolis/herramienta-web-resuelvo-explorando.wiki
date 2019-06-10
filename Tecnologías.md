@@ -1,4 +1,4 @@
-Las **tecnologías **usadas para desarrollar este módulo del proyecto son:
+Las **tecnologías** usadas para desarrollar este módulo del proyecto son:
 
 -**PHP**, **JavaScript**, **JQuery**
 Para el desarrollo de las funcionalidades
