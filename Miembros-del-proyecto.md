@@ -1,8 +1,8 @@
 **Responsable**
 
-* Mg. Lliteras Alejandra Beatriz
+* Alejandra Beatriz Lliteras
 
 **Becarios**
 
 * Pedro A. Dal Bianco 
-* Federico Mozoon Corporaal
+* Federico R. Mozzon Corporaal
