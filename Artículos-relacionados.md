@@ -1,1 +1,3 @@
+- Alejandra B. Lliteras, Julián Grigera, Federico R. Mozzon Corporaal, Pedro A. Dal Bianco, Silvia E. Gordillo, Mirtha García, Fernanda Zapata and Karina Alvarez. **Uso de tecnología móvil para concientizar sobre la conservación de condrictios en el mar de la costa atlántica argentina.** II Congreso Argentino de Ciencia Abierta y Ciudadana (CIACIAR). UNSAM. Noviembre de 2018. (Poster)
+
 - Mozzon Corporaal, F. R., Dal Bianco, P. A., Lliteras, A. B., Grigera, J., & Gordillo, S. E. (2018). **Una herramienta de autor web para generar aplicaciones educativas basadas en posicionamiento con interacción física**. In XXIV Congreso Argentino de Ciencias de la Computación (La Plata, 2018).
